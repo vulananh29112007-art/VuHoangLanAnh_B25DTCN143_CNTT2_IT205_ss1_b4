@@ -1,0 +1,10 @@
+patient_id = input("Nhập mã bệnh nhân:")
+temperature = float(input("Nhập nhiệt độ cơ thể:"))
+beat_heat = int(input("Nhập nhịp tim:"))
+
+print(f"---kết quả chuẩn hóa dữ liệu---\n Mã bệnh nhân:{patient_id} \n Nhiệt độ cơ thể: {temperature} độ C \n ")
+print(f"\n=> Kiểu dữ liệu hệ thống ghi nhận: {type(temperature)} ")
+print(f"\nNhịp tim {beat_heat}/phút")
+print(f"\n=> Kiểu dữ liệu hệ thống ghi nhận: {type(beat_heat)}")
+print("\n==============================")
+print("\n Thông báo: Dữ Liệu hợp Lệ. Màn hình Monitor đã sẵn sàng kết nối!")
